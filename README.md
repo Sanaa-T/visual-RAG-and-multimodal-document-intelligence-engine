@@ -8,13 +8,13 @@ Over six weeks, you will build this system from the ground up in pure Python—s
 
 ## 6-Week Roadmap
 
-> **Note:** **Weeks 1–2** are currently unlocked. Modules for **Weeks 3–6** unlock progressively each week as we move through the guided project.
+> **Note:** **Weeks 1–3** are currently unlocked. Modules for **Weeks 4–6** unlock progressively each week as we move through the guided project.
 
 | Week | Focus | Core Deliverable | Status |
 | :--- | :--- | :--- | :--- |
 | **Week 1** | Embeddings, Vector Search & Classic Text-RAG Baseline (Onboarding + Build) | Working `PyMuPDF` + `all-MiniLM-L6-v2` + `FAISS` pipeline & 10-query failure log | [Unlocked (`week-1/`)](week-1/README.md) |
 | **Week 2** | Failure Analysis on Visually Dense PDFs & Intro to Vision-Language Models | Categorized failure taxonomy & first VLM page-image Q&A experiments | [Unlocked (week-2/)](week-2/README.md) |
-| **Week 3** | Visual Document Retrieval with Patch-Level VLM Embeddings (ColPali / ColQwen) | Late-interaction (MaxSim) visual retriever over rendered PDF pages | Unlocks Week 3 |
+| **Week 3** | Visual Document Retrieval with Patch-Level VLM Embeddings (ColPali / ColQwen) | Late-interaction (MaxSim) visual retriever over rendered PDF pages | [Unlocked (week-3/)](week-3/README.md) |
 | **Week 4** | VLM Multimodal Reasoning & Exact Bounding-Box Visual Grounding | Grounded answers with highlighted region bounding boxes on source pages | Unlocks Week 4 |
 | **Week 5** | Anti-Hallucination Engine (Claim-Level Faithfulness Verification & Strict Abstention) | Claim decomposition, evidence verification, and calibrated abstention | Unlocks Week 5 |
 | **Week 6** | Quantitative Benchmarking (Flat Text RAG vs. Verified Visual RAG) & Interactive Web App | Evaluation report (Recall@k, faithfulness, abstention) + Streamlit/Gradio app | Unlocks Week 6 |
@@ -34,6 +34,10 @@ Over six weeks, you will build this system from the ground up in pure Python—s
 │   ├── README.md           # Week 2 mini-book, curated video track & milestone
 │   ├── vlm_experiments.ipynb   # Colab T4-ready workbook (failure taxonomy, patching, CLIP retrieval & VLM page Q&A)
 │   └── vlm_comparison_template.md # Side-by-side Text-RAG vs. VLM evaluation log template
+├── week-3/
+│   ├── README.md           # Week 3 mini-book, curated video track & milestone
+│   ├── visual_retrieval_workbook.ipynb # Colab T4-ready workbook (MaxSim from scratch, ColQwen2 indexing, similarity maps, binary quantization & retrieval benchmarking)
+│   └── retrieval_benchmark_template.md # Head-to-head Text-RAG vs. CLIP vs. ColQwen2 retrieval benchmark log template
 ├── requirements.txt        # Minimal Week 1 Python dependencies
 ├── .gitignore              # Standard Python / Jupyter / cache exclusions
 └── README.md               # Project overview & roadmap
